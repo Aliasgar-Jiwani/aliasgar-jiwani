@@ -63,11 +63,13 @@ I'm a passionate software developer specializing in **backend development** and 
 
 ## 💼 Professional Experience
 
-**Software Developer @ Blackfly** (Remote)
-- Developed microservice-based backends with **Spring Boot** and **MongoDB**
-- Improved backend response time by **20%** through optimization
-- Increased test coverage by **30%** with automated testing pipelines
-- Containerized services using **Docker** for environment consistency
+**Assistant Professor @ Parul University**
+
+* Taught **HTML and CSS fundamentals** to first-semester students
+* Conducted **hands-on lab sessions** focused on real web development
+* Trained **300+ students** in foundational front-end technologies
+* Served as **Subject Coordinator**, managing syllabus planning and academic delivery
+* Prepared **study material, lab manuals, and question papers** for the subject
 
 **Software Developer Intern @ Bio Spectronics**
 - Built embedded software for bio-chemical analyzers using **Python (PyQt5)**
